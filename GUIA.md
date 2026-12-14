@@ -15,4 +15,4 @@ Termina primero cualquier copia o traslado de archivos. ShowHide puede reiniciar
 
 Para consultar los archivos ocultos, evita arrastrarlos al icono del Dock. Esa función cambia el atributo de visibilidad de los propios archivos. Ocultar un archivo no protege su contenido.
 
-La traducción se ha validado sin activar el cambio de visibilidad. El funcionamiento de la aplicación original en versiones recientes de macOS queda pendiente de prueba.
+El 14 de diciembre de 2026, kaoskinkae confirmó que la versión en castellano funcionaba en su Mac. La función de arrastrar y soltar no se ha verificado por separado.
