@@ -18,6 +18,6 @@ On macOS with Python 3.8 or later, extract the ZIP and run `python3 traducir.py`
 
 ## Verification and limits
 
-The tested original identifies itself as ShowHide 1.0, build 1, for Intel x86_64. The generator checks the interface structure after translation. The executable matched the original byte for byte. macOS Foundation selected the Spanish MainMenu resource. Finder visibility changes and drag-and-drop behavior were not tested. No official GitHub repository was verified.
+The tested original identifies itself as ShowHide 1.0, build 1, for Intel x86_64. The generator checks the interface structure after translation. The executable matched the original byte for byte. macOS Foundation selected the Spanish MainMenu resource. On 14 December 2026, kaoskinkae confirmed that the Spanish edition worked on their Mac. Drag-and-drop behavior was not verified separately. No official GitHub repository was verified.
 
 <sub>Spanish localization · kaoskinkae · Prepared with OpenAI Codex</sub>
