@@ -1,8 +1,8 @@
-# ShowHide 1.0 in Spanish
+# ShowHide
 
 **JLRoman** created ShowHide for macOS. The original credits name JLRoman for engineering, interface design, testing and documentation. [Historical listing and usage notes](https://mac.majorgeeks.com/files/details/showhide.html).
 
-[Descargar traducción](https://github.com/kaoskinkae/ShowHide-es/archive/refs/heads/main.zip) · [Guía en castellano](GUIA.md) · [Review the generator](traducir.py)
+[Release 1.0](https://github.com/kaoskinkae/ShowHide/releases/tag/v1.0) · [Download ZIP](https://github.com/kaoskinkae/ShowHide/releases/download/v1.0/ShowHide-1.0.zip) · [Guía en castellano](GUIA.md) · [Review the generator](traducir.py)
 
 ## What ShowHide does
 
